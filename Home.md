@@ -37,16 +37,16 @@
 ***
 
 ### 코드 설명
-![](https://github.com/LYounD/pygame/blob/master/new_tetris/def define.JPG)
+![](https://github.com/LYounD/pygame/blob/master/new_tetris/def_define.JPG)
 * 기본적인 함수들(블록 생성, 게임 판 생성)의 정의 부분입니다.
 
 ![](https://github.com/LYounD/pygame/blob/master/new_tetris/base.JPG)
 * 게임의 기본틀을 실행시키는 코드입니다.
 
-![](https://github.com/LYounD/pygame/blob/master/new_tetris/map block.JPG)
+![](https://github.com/LYounD/pygame/blob/master/new_tetris/map_block.JPG)
 * 기본적 진행상황에 대한 코드입니다.
 
-![](https://github.com/LYounD/pygame/blob/master/new_tetris/define input.JPG)
+![](https://github.com/LYounD/pygame/blob/master/new_tetris/define_input.JPG)
 * 입력에 대한 반응을 정해둔 코드입니다.
 
 ![](https://github.com/LYounD/pygame/blob/master/new_tetris/effection.JPG)
@@ -58,7 +58,7 @@
 ![](https://github.com/LYounD/pygame/blob/master/new_tetris/start.JPG)
 * (안내화면이 지나간 후) 기본 게임 시작 화면입니다.
 
-![](https://github.com/LYounD/pygame/blob/master/new_tetris/deletion end effection.JPG)
+![](https://github.com/LYounD/pygame/blob/master/new_tetris/deletion_and_effection.JPG)
 * 효과 실행 및 삭제가 이뤄지는 화면입니다.
 
 ![](https://github.com/LYounD/pygame/blob/master/new_tetris/effected.JPG)
